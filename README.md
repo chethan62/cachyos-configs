@@ -9,3 +9,4 @@ Backup of my CachyOS configuration files.
 - **cachyos-skel-*.tar.gz** — Fresh user template
 - **sddm-config-*.tar.gz** — SDDM theme config
 - **10-session.conf** — Plasma as default session
+- **installed-desktop-environments.md** — Desktop environments / sessions installed (2026-12-17)
